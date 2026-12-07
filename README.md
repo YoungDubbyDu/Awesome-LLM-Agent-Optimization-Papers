@@ -158,7 +158,7 @@ This is the reading list for the survey **"A Survey on the Optimization of Large
 - Search-o1: Agentic Search-Enhanced Large Reasoning Models (**arXiv 2025**) [[paper](https://arxiv.org/pdf/2501.05366)] [[code](https://github.com/sunnynexus/Search-o1)]
 - WebThinker: Empowering Large Reasoning Models with Deep Research Capability (**NeurIPS 2025**) [[paper](https://arxiv.org/abs/2504.21776)] [[code](https://github.com/RUC-NLPIR/WebThinker)]
 - FlowSearch: Advancing Deep Research with Dynamic Structured Knowledge Flow (**arXiv 2025**) [[paper](https://arxiv.org/abs/2510.08521)]
-- Over-Searching in Search-Augmented Large Language Models (**EACL 2026**) [[paper](https://arxiv.org/abs/2601.05503)] [[code](https://github.com/apple/ml-over-searching)]
+- Over-Searching in Search-Augmented Large Language Models (**EACL 2026**) [[paper](https://arxiv.org/abs/2601.05503)] [[code](https://github.com/apple-aiml-research/ml-over-searching)]
 
 ## Context Management-based
 
