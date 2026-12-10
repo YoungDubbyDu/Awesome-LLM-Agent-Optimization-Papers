@@ -264,6 +264,7 @@ This is the reading list for the survey **"A Survey on the Optimization of Large
 
 ## Science
 
+- Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks (**arXiv 2026**) [[paper](https://arxiv.org/abs/2612.07814)]
 - AutoSR: Automatic Symbolic Regression by Searching Research States (**arXiv 2026**) [[paper](https://arxiv.org/abs/2608.16876)] [[code](https://github.com/AutoResearch-Factory/AutoSR)]
 - AutoNumerics: An Autonomous, PDE-Agnostic Multi-Agent Pipeline for Scientific Computing (**arXiv 2026**) [[paper](https://arxiv.org/abs/2602.17607)] [[code](https://github.com/Daviddjddu/Autonumerics)]
 - InternAgent-1.5: A Unified Agentic Framework for Long-Horizon Autonomous Scientific Discovery (**arXiv 2026**) [[paper](https://arxiv.org/abs/2602.08990)] [[code](https://github.com/InternScience/InternAgent)]
