@@ -248,6 +248,7 @@ If you find this list helpful, please consider giving the repo a ⭐ Star. It he
 - MCP_RADAR: Multi-Dimensional Benchmark for Evaluating Tool Use Capabilities in Large Language Models (**arXiv 2025**) [[paper](https://arxiv.org/pdf/2505.16700)] [[code](https://anonymous.4open.science/r/MCPRadar-B143)]
 - PerspectiveGap: A Benchmark for Multi-Agent Orchestration Prompting (**arXiv 2026**) [[paper](https://arxiv.org/abs/2606.08878)] [[code](https://github.com/WhymustIhaveaname/PerspectiveGap)]
 - SciΠvot: Benchmarking Principal-Investigator Judgment at Pivotal Moments of Scientific AutoResearch Agents (**arXiv 2026**) [[paper](https://arxiv.org/abs/2610.21082)] [[code](https://github.com/AutoResearch-Factory/SciPIvot)]
+- HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness? (**arXiv 2026**) [[paper](https://arxiv.org/abs/2609.01437)]
 
 # Application
 
