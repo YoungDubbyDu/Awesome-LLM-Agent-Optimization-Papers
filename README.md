@@ -6,6 +6,12 @@
 
 This is the reading list for the survey **"A Survey on the Optimization of Large Language Model-based Agents"** ([ACM CSUR](https://dl.acm.org/doi/10.1145/3789261)), which systematically explores various optimization techniques for enhancing LLM-based agents. The survey categorizes existing works into parameter-driven optimization, parameter-free optimization, datasets and benchmarks, and real-world applications. We will keep adding papers and improving the list. Any suggestions and PRs are welcome!
 
+## 🤝 Contributing
+
+We welcome PRs that add relevant papers! Please follow the existing entry format and place your paper in the appropriate section.
+
+If you find this list helpful, please consider giving the repo a ⭐ Star. It helps others discover the list and keeps it growing. Thank you for your support!
+
 <div align="center">
   <img src="https://github.com/user-attachments/assets/7ad2d1e2-17c7-42bc-bcbc-a615209b1a5a" width="50%">
 </div>
