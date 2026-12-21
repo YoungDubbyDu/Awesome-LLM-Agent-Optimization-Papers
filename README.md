@@ -139,6 +139,7 @@ If you find this list helpful, please consider giving the repo a ⭐ Star. It he
 - OPRO: LARGE LANGUAGE MODELS AS OPTIMIZERS (ICLR 2024) [[paper](https://arxiv.org/abs/2309.03409)] [[code](https://github.com/google-deepmind/opro)]
 - MPO: Boosting LLM Agents with Meta Plan Optimization (**arXiv 2025**) [[paper](https://arxiv.org/abs/2503.02682)]
 - PEvo: Implicit Behavioral Alignment of Language Agents in High-Stakes Crowd Simulations (**EMNLP 2025**) [[paper](https://arxiv.org/abs/2509.16457)]
+- AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation (**ICLR 2027**) [[paper](https://arxiv.org/abs/2609.35530)] [[code](https://github.com/KuOnoda/AutoRef)]
 
 ## Tool-based
 
