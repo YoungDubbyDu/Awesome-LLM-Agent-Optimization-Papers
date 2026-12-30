@@ -90,6 +90,7 @@ If you find this list helpful, please consider giving the repo a ⭐ Star. It he
 - DRACO: Fine-Grained Credit Assignment with Dynamic Rubrics for Long-Horizon Agent Training (**arXiv 2026**) [[paper](https://arxiv.org/abs/2609.04094)] [[code](https://github.com/IBM/draco)]
 - Asking for What Was Never Requested: Horizontal and Vertical Proactivity in Agents (**arXiv 2026**) [[paper](https://arxiv.org/abs/2609.37236)] [[code](https://github.com/dolev31/ProactiveInquirer)]
 - NeuroMAS: Multi-Agent Systems as Neural Networks with Joint Reinforcement Learning (**The First Conference on Statistics and Trustworthy AI for Cross (X)-Domain Acceleration (STAI-X 2026), Paper Award Honorable Mention**) [[paper](https://arxiv.org/abs/2605.16757)] [[code](https://github.com/haoranlustat/NeuroMAS)]
+- TailRL: Tail-Likelihood Reinforcement Learning (**arXiv 2026**) [[paper](https://arxiv.org/abs/2609.02987)] [[code](https://github.com/Zanette-Labs/TailRL)]
 
 ## Hybrid Fine-Tuning Optimization
 
