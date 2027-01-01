@@ -169,6 +169,7 @@ If you find this list helpful, please consider giving the repo a ⭐ Star. It he
 ## Context Management-based
 
 - TokenPilot: Cache-Efficient Context Management for LLM Agents (**EMNLP 2026**) [[paper](https://arxiv.org/abs/2606.17016)] [[code](https://github.com/zjunlp/LightRSI)]
+- Harnessing LLMs as Agents: What Does It Cost? (**arXiv** **2026**) [[paper](https://arxiv.org/abs/2610.02488)]
 
 ## Multi-Agent 
 
